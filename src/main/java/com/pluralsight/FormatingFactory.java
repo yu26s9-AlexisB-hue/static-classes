@@ -2,8 +2,8 @@ package com.pluralsight;
 
 public class FormatingFactory {
     public static String basicNameFormat(String firstName, String lastName){
-        firstName = "Alexis";
-        lastName = "Barrett";
+//        firstName = "Alexis";
+//        lastName = "Barrett";
 
         return firstName + " " + lastName;
 

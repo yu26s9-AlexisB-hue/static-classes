@@ -5,6 +5,6 @@ public class Main {
 
         System.out.println(FormatingFactory.formalNameFormat("prefix", "firstName", "middleName", "lastName","suffix"));
         System.out.println(FormatingFactory.fullNameFormat("firstName", "middleName","lastName", "suffix"));
-        System.out.println(FormatingFactory.basicNameFormat("firsName", "lastName"));
+        System.out.println(FormatingFactory.basicNameFormat("Sayed", "Essapour"));
     }
 }
